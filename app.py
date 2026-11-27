@@ -16,12 +16,13 @@ st.set_page_config(page_title="FaceTrack | Project Report", page_icon="◉", lay
 # PROJECT LINKS  --  EDIT ONLY THIS BLOCK
 # Paste your real links between the quotation marks.
 # ----------------------------------------------------------------------
-PROJECT_PPT_URL = "https://github.com/PASTE-YOUR-PPT-LINK-HERE"          # "Go to the Project GitHub PPT"
-PROJECT_GITHUB_URL = "https://github.com/PASTE-YOUR-REPOSITORY-LINK-HERE"  # "Go to the Project GitHub Repository"
-PROJECT_REPORT_PDF_URL = "https://PASTE-YOUR-REPORT-PDF-LINK-HERE"        # "Get the PDF version of this Report"
-YOUTUBE_DEMO_URL = "https://www.youtube.com/watch?v=6o67hmDYLvw"          # YouTube demo video shown in section 2
-# ----------------------------------------------------------------------
+PROJECT_PPT_URL = "https://github.com/sumancolab888-stack/video_analytics_project-master/blob/main/project_ppt.pptx?raw=true"
 
+PROJECT_GITHUB_URL = "https://github.com/sumancolab888-stack/video_analytics_project-master"
+
+PROJECT_REPORT_PDF_URL = "https://github.com/sumancolab888-stack/video_analytics_project-master/blob/main/FaceTrack_Project_Report_Final.pdf?raw=true"
+
+YOUTUBE_DEMO_URL = "https://www.youtube.com/watch?v=6o67hmDYLvw"
 CSS = """
 <style>
 html {scroll-behavior:smooth; scroll-padding-top:112px;}
