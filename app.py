@@ -16,7 +16,7 @@ st.set_page_config(page_title="FaceTrack | Project Report", page_icon="◉", lay
 # PROJECT LINKS  --  EDIT ONLY THIS BLOCK
 # Paste your real links between the quotation marks.
 # ----------------------------------------------------------------------
-PROJECT_PPT_URL = "https://github.com/sumancolab888-stack/video_analytics_project-master/blob/main/project_ppt.pptx?raw=true"
+PROJECT_PPT_URL = "https://github.com/sumancolab888-stack/video_analytics_project-master/blob/main/project_ppt.pptx"
 
 PROJECT_GITHUB_URL = "https://github.com/sumancolab888-stack/video_analytics_project-master"
 
